@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form pemesan pizza</title>
+    <link rel="shortcut icon" href="icon.png" type="image/x-icon">
+</head>
+<b>
+    <!-- Header -->
+     <header>
+        <h1>from pemesanan pizza</h1>
+        <p>Pizza enak & murah banget!!!😆</p>
+
+        <nav>
+            <a href="#order">pesan sekarang</a><br>
+            <a href="#lihat menu">lihat menu</a><br>
+            <a href="#kontak">kontak kami</a>
+        </nav>
+        <hr>
+     </header>
+     <!-- selection: promosi -->
+      <section>
+        <h2>promo hari ini!!</h2>
+        <img src="pizza img.avif" alt="promo pizza" width="300">
+        <p><mark>diskon 30%</mark> untuk semua pizza ukuran besar!</p>
+        <ul>
+            <li>rotinya enak banget</li>
+            <li>harganya murah</li>
+        </ul>
+      </section>
+      <!-- Section Menu -->
+       <section id="lihat menu"></section>
+       <section>
+        <h2>menu pizza kami</h2>
+        <table border="1">
+            <tr>
+                <th>nama pizza</th>
+                <th> Large</th>
+                <th> Medium</th>
+                <th> Small</th>
+            </tr>
+            <tr>
+                <td>Mozarela</td>
+                <td>RP.48.000</td>
+                <td>RP.40.000</td>
+                <td>RP.25.000</td>
+                
+            </tr>
+            <tr>
+                <td>Paperoni</td>
+                <td>RP48.000</td>
+                <td>Rp.40.000</td>            
+                <td>Rp.25.000</td>            
+            </tr>
+            <tr>
+                <td>BBQ Chiken</td>
+                <td>RP.58.000</td>
+                <td>RP.46.000</td>
+                <td>RP.28.000</td>
+            </tr>
+            <tr>
+                <td>Chiken Royal</td>
+                <td>RP58.000</td>
+                <td>RP.46.000</td>
+                <td>RP.28.000</td>
+            </tr>
+            <tr>
+                <td>Caribbien Celebration</td>
+                <td>RP.64.000</td>
+                <td>RP.48.000</td>
+                <td>RP.30.000</td>
+            </tr>
+            <tr>
+                <td>Super Supreme</td>
+                <td>RP.64.000</td>
+                <td>RP.48.000</td>
+                <td>RP.30.000</td>
+            </tr>
+        </table>
+       </section>
+       <!-- Secction form order -->
+        <section id="order"></section>
+        <section>
+            <h2>pesan disini</h2>
+            <form action="https://formspree.io/f/maeworgq" method="post">
+                <label for="pemesan">nama pemesan:</label><br>
+                <input id="pemesan" type="text" name="pemesan"><br><br>
+
+                <label for="email">Email pemesan:</label><br>
+                <input type="email" name="email" id="email"><br><br>
+
+                <label for="">size pizza:</label><br>
+                <select name="Ukuran" id="ukuran">
+                    <option value="Large">Large</option>
+                    <option value="Medium">Medium</option>
+                    <option value="Small">Small</option>
+                </select>
+
+                <p>pilih toping</p>
+                <input type="checkbox" name="Toping" id="keju" value="keju"> <label for="">keju</label>
+                <input type="checkbox" name="Toping" id="jamur" value="jamur"> <label for="">jamur</label>
+                <input type="checkbox" name="Toping" id="sosis" value="sosis"> <label for="">sosis</label>
+
+                <p>jenis saus</p>
+                <input type="radio" name="saus" id="saus BBQ" value="Saus BBQ"> <label for="saus BBQ">saus BBQ</label>
+                <input type="radio" name="saus" id="saos tomato" value="Saos Tomat"> <label for="saus tomato">saus tomato</label>
+                <input type="radio" name="saus" id="saus hot" value="Saus Hot"> <label for="saos hot">saus hot</label>
+
+                <br><br><label for="">catatan</label>
+                <br><textarea name="catatan" id="" cols="50" rows="5"></textarea><br><br>
+
+                <button type="submit">pesan sekarang</button>
+                <button type="reset">reset</button>
+
+                  </form>
+        </section>
+
+        <!-- section contact us -->
+         <section id="kontak"></section>
+        <section>
+            <h2>kontak kami</h2>
+            <p>📍 jln.kalibaru timur V no.6, kec.cilincing, jakarta utara</p>
+            <p>📞 <a target="_blank" href="https://wa.me/+6281992373219?text=Halo%20Saya%20Mau%20Pesan%20Pizza">+62 819-9237-3219</a></p>
+            <p>✉️ <a href="mailto:hirzailma8@gmail.com">hirzailma.com</a></p>
+        </section>
+
+         <!-- footer -->
+          <footer>
+            <hr>
+            <p><small>&copy; 2026 pizza lezat. </small></p>
+          </footer>
